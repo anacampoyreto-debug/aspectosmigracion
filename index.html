@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multiculturalidad e Integración · 3º ESO</title>
+
+<style>
+:root{
+  --bg:#f4f8ff;
+  --card:#ffffff;
+  --ink:#1f2a44;
+  --blue:#3b82f6;
+  --green:#22c55e;
+  --red:#ef4444;
+  --line:#dbeafe;
+}
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:var(--bg);
+  color:var(--ink);
+}
+
+.wrap{
+  width:90%;
+  margin:auto;
+  margin-top:20px;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:16px;
+  margin-bottom:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+h1,h2{
+  color:var(--blue);
+}
+
+button{
+  padding:10px 15px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+.ok{background:var(--green);color:white;}
+.bad{background:var(--red);color:white;}
+
+.hidden{display:none;}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<h1>🌍 Multiculturalidad e Integración</h1>
+
+<div class="card">
+<h2>📘 Explicación clara</h2>
+<p><b>Multiculturalidad:</b> aceptar que personas de otros países mantengan su cultura (comida, costumbres, idioma…).</p>
+
+<p><b>Integración:</b> convivir respetando normas comunes (leyes, respeto, convivencia).</p>
+
+<p><b>Problema:</b> si no hay aceptación → puede aparecer <b>marginación, racismo o xenofobia</b>.</p>
+</div>
+
+<div class="card">
+<h2>🎯 Ejemplos del día a día</h2>
+
+<ul>
+<li>Un alumno nuevo no habla bien español → algunos se ríen ❌</li>
+<li>Una chica lleva ropa típica de su país → otros la respetan ✅</li>
+<li>Un grupo no deja jugar a otro por ser extranjero ❌</li>
+<li>Un profesor adapta actividades para incluir a todos ✅</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h2>🧠 Actividad 1: ¿Es correcto o incorrecto?</h2>
+
+<p>1. No invitar a alguien por ser de otro país:</p>
+<button onclick="res('r1','bad')">Correcto</button>
+<button onclick="res('r1','ok')">Incorrecto</button>
+<p id="r1" class="hidden"></p>
+
+<p>2. Respetar la comida de otra cultura:</p>
+<button onclick="res('r2','ok')">Correcto</button>
+<button onclick="res('r2','bad')">Incorrecto</button>
+<p id="r2" class="hidden"></p>
+
+</div>
+
+<div class="card">
+<h2>💭 Actividad 2: Reflexiona</h2>
+
+<p>Responde en tu cuaderno:</p>
+
+<ul>
+<li>¿Cómo te sentirías si nadie hablara contigo al llegar a otro país?</li>
+<li>¿Qué harías tú para ayudar a alguien nuevo en clase?</li>
+<li>¿Has visto alguna situación injusta? ¿Qué hiciste?</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h2>🎭 Actividad 3: Caso real</h2>
+
+<p><b>Situación:</b> Llega un alumno nuevo de otro país. No entiende bien el idioma y nadie se sienta con él.</p>
+
+<p><b>Pregunta:</b> ¿Qué harías tú?</p>
+
+<ul>
+<li>Ignorarlo</li>
+<li>Ayudarle</li>
+<li>Reírte</li>
+</ul>
+
+<p>👉 Explica tu decisión</p>
+
+</div>
+
+<div class="card">
+<h2>🔥 Mini debate</h2>
+
+<p>👉 ¿Deben los inmigrantes adaptarse totalmente o la sociedad también debe cambiar?</p>
+
+<p>Escribe tu opinión y justifícala.</p>
+
+</div>
+
+</div>
+
+<script>
+function res(id,type){
+  let el=document.getElementById(id);
+  el.classList.remove("hidden");
+
+  if(type=="ok"){
+    el.innerHTML="✅ Bien pensado. Respeto e inclusión.";
+    el.style.color="green";
+  }else{
+    el.innerHTML="❌ Incorrecto. Esto genera discriminación.";
+    el.style.color="red";
+  }
+}
+</script>
+
+</body>
+</html>
